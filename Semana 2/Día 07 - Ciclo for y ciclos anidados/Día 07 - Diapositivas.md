@@ -110,11 +110,11 @@ for (int i = 1; i <= n; i++) {
 
 # ¿Cuál ciclo uso?
 
-| Situación | Ciclo |
-|---|---|
-| Sé **cuántas veces** | `for` |
-| **Mientras** algo pase | `while` |
-| **Al menos una vez** | `do-while` |
+| Situación              | Ciclo      |
+| ---------------------- | ---------- |
+| Sé **cuántas veces**   | `for`      |
+| **Mientras** algo pase | `while`    |
+| **Al menos una vez**   | `do-while` |
 
 Todos son equivalentes: elige el **más claro**.
 
