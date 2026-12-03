@@ -11,12 +11,10 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Drawing 2026-11-16 16.00.11.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-11-16 16.00.11.excalidraw"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -78,8 +76,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "c4d04cb1986d7759",
@@ -243,12 +240,12 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Drawing 2026-11-16 16.00.11.excalidraw.md",
     "Semana 2/Día 06 - Ciclos while y do-while/Día 06 - Diapositivas.md",
     "file:/home/adrian/Documents/Cuestionario-Mesa-Redonda-Clases-1-5.md",
     "file:/home/adrian/Documents/MAIN/merkizi/MANUAL_PRODUCTO.md",
     "Semana 1/Día 04 - Métodos y entrada de datos/Día 04 - Diapositivas.md",
     "Semana 1/Día 05 - Decisiones/Día 05 - Diapositivas.md",
-    "Drawing 2026-11-16 16.00.11.excalidraw.md",
     "README.md",
     "Semana 1/Día 03 - Operadores y expresiones/Día 03 - Diapositivas.md",
     "Semana 1/Día 01 - La computadora y los algoritmos/Día 01 - Práctica.md",
