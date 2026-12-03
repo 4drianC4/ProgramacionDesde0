@@ -11,10 +11,14 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Semana 2/Día 07 - Ciclo for y ciclos anidados/Día 07 - Diapositivas.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Día 07 - Diapositivas"
             }
           }
         ]
@@ -240,6 +244,8 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Semana 2/Día 08 - Cadenas/Día 08 - Diapositivas.md",
+    "Semana 2/Día 07 - Ciclo for y ciclos anidados/Día 07 - Diapositivas.md",
     "Drawing 2026-11-16 16.00.11.excalidraw.md",
     "Semana 2/Día 06 - Ciclos while y do-while/Día 06 - Diapositivas.md",
     "file:/home/adrian/Documents/Cuestionario-Mesa-Redonda-Clases-1-5.md",
@@ -269,11 +275,9 @@
     "Semana 2/Día 09 - Arreglos/Día 09 - Apuntes.md.tmp.731611.7711beb39b53",
     "Semana 2/Día 09 - Arreglos",
     "Semana 2/Día 08 - Cadenas/Día 08 - Práctica.md.tmp.731611.6f2bfd1df0f8",
-    "Semana 2/Día 08 - Cadenas/Día 08 - Diapositivas.md",
     "Semana 2/Día 08 - Cadenas/Día 08 - Diapositivas.md.tmp.731611.aaa25e2ed917",
     "Semana 2/Día 08 - Cadenas/Día 08 - Práctica.md",
     "Semana 2/Día 08 - Cadenas/Día 08 - Apuntes.md",
-    "Semana 2/Día 07 - Ciclo for y ciclos anidados/Día 07 - Diapositivas.md",
     "Semana 2/Día 07 - Ciclo for y ciclos anidados/Día 07 - Práctica.md",
     "Semana 2/Día 07 - Ciclo for y ciclos anidados/Día 07 - Apuntes.md",
     "07 Diapositivas/img/logo-umss.jpg",
