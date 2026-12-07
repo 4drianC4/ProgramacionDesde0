@@ -11,10 +11,12 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "excalidraw",
+              "state": {
+                "file": "Drawing 2026-11-16 16.00.11.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-11-16 16.00.11.excalidraw"
             }
           }
         ]
@@ -76,8 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "c4d04cb1986d7759",
@@ -241,12 +242,12 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Semana 2/Día 08 - Cadenas/Día 08 - Diapositivas.md",
     "file:/home/adrian/Downloads/Resumen de cambios — rama adrian (merkizi-back).md",
     "Semana 2/Día 07 - Ciclo for y ciclos anidados/Día 07 - Diapositivas.md",
     "Drawing 2026-11-16 16.00.11.excalidraw.md",
     "file:/home/adrian/Documents/MAIN/merkizi/MANUAL_BACKEND.md",
     "file:/home/adrian/Documents/MAIN/landings/TheBigBackend/README.md",
-    "Semana 2/Día 08 - Cadenas/Día 08 - Diapositivas.md",
     "Semana 2/Día 06 - Ciclos while y do-while/Día 06 - Diapositivas.md",
     "file:/home/adrian/Documents/Cuestionario-Mesa-Redonda-Clases-1-5.md",
     "file:/home/adrian/Documents/MAIN/merkizi/MANUAL_PRODUCTO.md",
