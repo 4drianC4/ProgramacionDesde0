@@ -176,11 +176,11 @@ if (c >= 'a' && c <= 'z') {
 
 # Texto ↔ número
 
-| De → a | Código |
-|---|---|
-| `"42"` → `42` | `Integer.parseInt(s)` |
+| De → a          | Código                  |
+| --------------- | ----------------------- |
+| `"42"` → `42`   | `Integer.parseInt(s)`   |
 | `"3.5"` → `3.5` | `Double.parseDouble(s)` |
-| `42` → `"42"` | `String.valueOf(n)` |
+| `42` → `"42"`   | `String.valueOf(n)`     |
 
 ---
 
